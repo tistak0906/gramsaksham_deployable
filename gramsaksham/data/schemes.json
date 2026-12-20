@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "note": "Compiled from official/government sources on the date in last_verified. Scheme rules change; always confirm on the official portal. GramSaksham cannot confirm eligibility or approval.",
+    "documents_note": "Required-document lists differ by lender, state and scheme version and were NOT verified here. Use the official portal's current checklist."
+  },
+  "schemes": [
+    {
+      "id": "pmfme",
+      "name": "PM Formalisation of Micro Food Processing Enterprises (PMFME)",
+      "name_hi": "पीएम सूक्ष्म खाद्य प्रसंस्करण उद्यम औपचारिकीकरण योजना (PMFME)",
+      "ministry": "Ministry of Food Processing Industries",
+      "kind": "Credit-linked subsidy",
+      "benefit_en": "Credit-linked capital subsidy of 35% of eligible project cost, maximum ₹10 lakh per unit, for setting up or upgrading individual or group micro food processing enterprises. Enterprises making the district's ODOP product are preferred. Support for SHGs and groups (e.g. seed capital, branding) exists under separate components.",
+      "benefit_hi": "सूक्ष्म खाद्य प्रसंस्करण इकाई लगाने या सुधारने के लिए पात्र परियोजना लागत का 35% क्रेडिट-लिंक्ड पूंजी सब्सिडी, अधिकतम ₹10 लाख प्रति इकाई। ज़िले के ODOP उत्पाद बनाने वाली इकाइयों को प्राथमिकता। SHG और समूहों के लिए अलग घटक हैं।",
+      "conditions_en": ["Micro food processing enterprise (investment limits per MSME norms)", "New or existing unit; unorganised units are the focus", "Bank loan is part of the structure; the subsidy is credit-linked"],
+      "verify_en": ["Scheme period was 2020-21 to 2025-26 per a Lok Sabha reply; confirm on the portal that it is open for NEW applications now", "Check whether your product is the district's ODOP product", "Your state's implementing agency may have its own process"],
+      "official_url": "https://pmfme.mofpi.gov.in",
+      "sources": ["https://eparlib.sansad.in/bitstream/123456789/2984561/1/AU1837_MNCmdx.pdf", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220061"],
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "pmegp",
+      "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+      "name_hi": "प्रधानमंत्री रोज़गार सृजन कार्यक्रम (PMEGP)",
+      "ministry": "Ministry of MSME (implemented by KVIC, State KVIBs and DICs)",
+      "kind": "Credit-linked margin-money subsidy",
+      "benefit_en": "Margin-money subsidy for NEW non-farm micro enterprises. General category: 25% of project cost in rural areas, 15% in urban. Special categories (incl. women, SC/ST, minorities): 35% rural, 25% urban. Maximum project cost for manufacturing is ₹50 lakh; for business/service about ₹20 lakh.",
+      "benefit_hi": "नई गैर-कृषि सूक्ष्म इकाइयों के लिए मार्जिन मनी सब्सिडी। सामान्य श्रेणी: ग्रामीण में 25%, शहरी में 15%। विशेष श्रेणी (महिला, SC/ST, अल्पसंख्यक आदि): ग्रामीण में 35%, शहरी में 25%। विनिर्माण में अधिकतम परियोजना लागत ₹50 लाख; व्यापार/सेवा में लगभग ₹20 लाख।",
+      "conditions_en": ["For new units only (existing PMEGP/REGP/MUDRA units may qualify for a second-loan upgrade)", "Only one person per family (self and spouse) can get assistance", "Units already receiving subsidy under another government scheme are not eligible", "Subsidy has a 3-year lock-in"],
+      "verify_en": ["Confirm your category and whether the area counts as rural", "Confirm the current project-cost ceilings and training (EDP) requirements on the portal"],
+      "official_url": "https://www.kviconline.gov.in/pmegpeportal/",
+      "sources": ["https://eparlib.nic.in/bitstream/123456789/652526/1/151636.pdf", "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638740881655062171.pdf", "https://dkvib.delhi.gov.in/sites/default/files/2022-11/salient-features-of-revised-ppmegp.pdf"],
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "mudra",
+      "name": "Pradhan Mantri MUDRA Yojana (PMMY)",
+      "name_hi": "प्रधानमंत्री मुद्रा योजना (PMMY)",
+      "ministry": "Ministry of Finance (MUDRA Ltd, via banks, NBFCs and MFIs)",
+      "kind": "Collateral-free-style micro loan (loan, not a subsidy)",
+      "benefit_en": "Loans for non-corporate, non-farm micro/small enterprises in manufacturing, trading, services and allied agriculture. Shishu: up to ₹50,000. Kishore: above ₹50,000 to ₹5 lakh. Tarun: above ₹5 lakh to ₹10 lakh. Tarun Plus: above ₹10 lakh to ₹20 lakh, only for borrowers who repaid an earlier Tarun loan.",
+      "benefit_hi": "विनिर्माण, व्यापार, सेवा और कृषि-सहायक गतिविधियों के गैर-कॉर्पोरेट सूक्ष्म उद्यमों के लिए ऋण। शिशु: ₹50,000 तक। किशोर: ₹50,000 से ₹5 लाख। तरुण: ₹5 लाख से ₹10 लाख। तरुण प्लस: ₹10 से ₹20 लाख, केवल उन्हें जिन्होंने पिछला तरुण ऋण चुका दिया हो।",
+      "conditions_en": ["This is a LOAN; it must be repaid with interest set by the lender", "Lender decides sanction after its own appraisal", "Apply at a bank/NBFC/MFI branch or via udyamimitra.in / jansamarth.in"],
+      "verify_en": ["Interest rate, margin and documents depend on the lender; ask the branch", "Tarun Plus needs a repaid Tarun loan"],
+      "official_url": "https://www.mudra.org.in",
+      "sources": ["https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170", "https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy"],
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "nrlm",
+      "name": "DAY-NRLM (Self-Help Group support and bank linkage)",
+      "name_hi": "दीनदयाल अंत्योदय योजना - राष्ट्रीय ग्रामीण आजीविका मिशन (DAY-NRLM)",
+      "ministry": "Ministry of Rural Development (RBI master circular guides bank lending)",
+      "kind": "SHG support, revolving fund and credit linkage",
+      "benefit_en": "For women SHGs promoted under DAY-NRLM: Revolving Fund corpus (RBI's April 2024 master circular says ₹20,000–₹30,000 per SHG; older circulars said ₹10,000–₹15,000), Community Investment Support Fund via federations, bank credit in doses (e.g. first dose 6× corpus or minimum ₹1.5 lakh), and an interest-subvention provision for women SHGs on loans up to ₹3 lakh. Banks may lend up to ₹10 lakh to individual members of well-performing, mature SHGs. No capital subsidy is given to SHGs.",
+      "benefit_hi": "DAY-NRLM के अंतर्गत महिला SHG के लिए: रिवॉल्विंग फंड (RBI के अप्रैल 2024 मास्टर सर्कुलर के अनुसार प्रति SHG ₹20,000–₹30,000), महासंघों के माध्यम से सामुदायिक निवेश सहायता कोष, किश्तों में बैंक ऋण (पहली किश्त: कोष का 6 गुना या न्यूनतम ₹1.5 लाख), और ₹3 लाख तक के ऋण पर महिला SHG के लिए ब्याज सहायता का प्रावधान। परिपक्व और अच्छे प्रदर्शन वाले SHG के सदस्यों को बैंक ₹10 लाख तक ऋण दे सकते हैं। SHG को पूंजी सब्सिडी नहीं मिलती।",
+      "conditions_en": ["SHG typically has 10–20 members and follows the 'Panchasutra' (regular meetings, savings, inter-loaning, repayment, books)", "SHG should be active at least 6 months for bank loans and meet grading norms", "Support is routed through the State Rural Livelihoods Mission"],
+      "verify_en": ["Amounts changed between circulars; confirm current figures with your block/State Rural Livelihoods Mission office", "Interest subvention differs between the 250 identified districts and other districts"],
+      "official_url": "https://nrlm.gov.in",
+      "sources": ["https://www.rbi.org.in/Scripts/BS_ViewMasterCirculars.aspx?Id=12665", "https://rbi.org.in/scripts/BS_ViewMasterCirculars.aspx?Id=12062&Mode=0"],
+      "last_verified": "2026-12-16"
+    }
+  ]
+}

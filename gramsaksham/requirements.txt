@@ -1,0 +1,9 @@
+streamlit>=1.50
+pandas
+numpy
+scipy
+networkx
+plotly
+gTTS            # optional: spoken replies (needs internet)
+google-genai    # optional: Gemini explanations / speech-to-text (needs GEMINI_API_KEY)
+pytest
